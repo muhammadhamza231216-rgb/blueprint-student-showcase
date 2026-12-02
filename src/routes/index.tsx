@@ -4,7 +4,14 @@ import { Menu, X, Mail, Github, Linkedin, ExternalLink, GraduationCap, Sparkles,
 import { profile } from "@/content/profile";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: `${profile.name} — Portfolio` }, { name: "description", content: profile.intro }] }),
+  head: () => ({ meta: [
+    { title: `${profile.name} — Portfolio` },
+    { name: "description", content: profile.intro },
+    { property: "og:title", content: `${profile.name} — Portfolio` },
+    { property: "og:description", content: profile.intro },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+  ] }),
   component: Index,
 });
 
@@ -94,16 +101,17 @@ function Index() {
         </section>
 
         <section id="projects" className="py-24">
-          <Heading kicker="Projects" title="Things I've built" />
+          <Heading kicker="Projects" title="Project ideas" />
           <div className="grid gap-6 md:grid-cols-2">
             {p.projects.map((pr, i) => (
               <article key={i} className={`${card} flex flex-col`}>
+                <p className="mb-3 text-sm font-medium text-primary">Suggested project · Not yet completed</p>
                 <h3 className="font-display text-xl font-semibold">{pr.name}</h3>
                 <p className="mt-3 flex-1 text-muted-foreground">{pr.description}</p>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {pr.tech.map((t, j) => <span key={j} className="rounded bg-secondary px-2 py-1 text-xs text-secondary-foreground">{t}</span>)}
                 </div>
-                <a href={pr.link} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">GitHub / Demo <ExternalLink size={14} /></a>
+                {pr.link && <a href={pr.link} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">GitHub / Demo <ExternalLink size={14} /></a>}
               </article>
             ))}
           </div>

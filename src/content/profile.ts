@@ -31,8 +31,20 @@ export const profile = {
     ],
   },
   projects: [
-    { name: "[Project 1 name]", description: "[Short description of project 1.]", tech: ["[Tech]", "[Tech]"], link: "#" },
-    { name: "[Project 2 name]", description: "[Short description of project 2.]", tech: ["[Tech]", "[Tech]"], link: "#" },
+    {
+      name: "Biotechnology Data Explorer",
+      description: "A suggested beginner project: explore a public biological dataset, organize the data, and create charts to identify patterns. This could help connect biotechnology studies with basic data analysis.",
+      tech: ["Python", "Pandas", "Matplotlib"],
+      status: "idea",
+      link: "",
+    },
+    {
+      name: "AI & Biotechnology Research Review",
+      description: "A suggested research project: review published examples of AI in biotechnology, such as drug discovery and disease detection, and summarize the findings in a presentation with cited sources.",
+      tech: ["Internet Research", "PowerPoint", "Canva"],
+      status: "idea",
+      link: "",
+    },
   ],
   education: { degree: "B.Sc. Biotechnology", university: "JECRC University", current: "Section A1 · [Current year / semester]" },
   contact: {
