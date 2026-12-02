@@ -2,10 +2,10 @@
 export const profile = {
   name: "Muhammad Hamza",
   intro: "[A short one or two sentence introduction about yourself.]",
-  interest: "[YOUR INTEREST]",
+  interest: "AI Skills",
   about: {
     education: "Pursuing a B.Sc. in Biotechnology at JECRC University (Section A1).",
-    interests: "[Describe what you enjoy learning and working on.]",
+    interests: "Learning and building my skills in Artificial Intelligence (AI).",
     careerGoal: "[Describe your career goal.]",
   },
   skills: {
