@@ -46,7 +46,7 @@ export const profile = {
       link: "",
     },
   ],
-  education: { degree: "B.Sc. Biotechnology", university: "JECRC University", current: "Section A1 · [Current year / semester]" },
+  education: { degree: "B.Sc. Biotechnology", university: "JECRC University", section: "A1" },
   contact: {
     email: "[your.email@example.com]",
     linkedin: "https://www.linkedin.com/in/[your-profile]",

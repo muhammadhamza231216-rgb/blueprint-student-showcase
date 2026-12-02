@@ -119,14 +119,31 @@ function Index() {
 
         <section id="education" className="py-24">
           <Heading kicker="Education" title="Academic background" />
-          <div className={`${card} flex gap-5`}>
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-accent text-primary"><GraduationCap /></div>
-            <div className="min-w-0">
-              <h3 className="font-display text-xl font-semibold">{p.education.degree}</h3>
-              <p className="mt-1 text-muted-foreground">{p.education.university}</p>
-              <p className="mt-2 text-sm text-primary">{p.education.current}</p>
+          <article aria-label="Education profile" className="rounded-lg border border-border border-t-2 border-t-primary bg-card/70 p-6 sm:p-8">
+            <div className="flex flex-col gap-6 sm:flex-row sm:gap-8">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg border border-primary/30 bg-accent/40 text-primary">
+                <GraduationCap size={28} aria-hidden="true" />
+              </div>
+              <dl className="grid min-w-0 flex-1 gap-x-10 gap-y-6 sm:grid-cols-2">
+                <div className="min-w-0">
+                  <dt className="mb-2 text-sm text-muted-foreground">College</dt>
+                  <dd className="font-display text-2xl font-semibold">{p.education.university}</dd>
+                </div>
+                <div className="min-w-0">
+                  <dt className="mb-2 text-sm text-muted-foreground">Course</dt>
+                  <dd className="font-display text-xl font-semibold text-primary">{p.education.degree}</dd>
+                </div>
+                <div className="min-w-0 border-t border-border pt-5">
+                  <dt className="mb-2 text-sm text-muted-foreground">Student</dt>
+                  <dd className="font-medium">{p.name}</dd>
+                </div>
+                <div className="min-w-0 border-t border-border pt-5">
+                  <dt className="mb-2 text-sm text-muted-foreground">Section</dt>
+                  <dd className="font-medium">{p.education.section}</dd>
+                </div>
+              </dl>
             </div>
-          </div>
+          </article>
         </section>
 
         <section id="contact" className="py-24">
