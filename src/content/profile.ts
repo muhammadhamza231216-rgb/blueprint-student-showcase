@@ -49,7 +49,7 @@ export const profile = {
   education: { degree: "B.Sc. Biotechnology", university: "JECRC University", section: "A1" },
   contact: {
     email: "muhammadhamza231216@gmail.com",
-    linkedin: "https://www.linkedin.com/in/[your-profile]",
+    linkedin: "https://www.linkedin.com/in/muhammad-hamza-undefined-798a47453",
     github: "https://github.com/[your-username]",
   },
 };

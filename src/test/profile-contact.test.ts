@@ -9,4 +9,14 @@ describe("Confirmed contact details", () => {
   it("has no bracketed placeholder left in the email", () => {
     expect(profile.contact.email).not.toMatch(/\[.*\]/);
   });
+
+  it("uses the supplied LinkedIn profile URL", () => {
+    expect(profile.contact.linkedin).toBe(
+      "https://www.linkedin.com/in/muhammad-hamza-undefined-798a47453",
+    );
+  });
+
+  it("has no bracketed placeholder left in the LinkedIn link", () => {
+    expect(profile.contact.linkedin).not.toMatch(/\[.*\]/);
+  });
 });
