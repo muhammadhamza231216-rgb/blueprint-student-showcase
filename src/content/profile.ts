@@ -1,10 +1,10 @@
 // ✏️ Edit everything about the portfolio here. Replace every [BRACKETED] value with your real details.
 export const profile = {
-  name: "[YOUR NAME]",
+  name: "Muhammad Hamza",
   intro: "[A short one or two sentence introduction about yourself.]",
   interest: "[YOUR INTEREST]",
   about: {
-    education: "[Describe your education, e.g. degree and university.]",
+    education: "Pursuing a B.Sc. in Biotechnology at JECRC University (Section A1).",
     interests: "[Describe what you enjoy learning and working on.]",
     careerGoal: "[Describe your career goal.]",
   },
@@ -16,7 +16,7 @@ export const profile = {
     { name: "[Project 1 name]", description: "[Short description of project 1.]", tech: ["[Tech]", "[Tech]"], link: "#" },
     { name: "[Project 2 name]", description: "[Short description of project 2.]", tech: ["[Tech]", "[Tech]"], link: "#" },
   ],
-  education: { degree: "[YOUR DEGREE]", university: "[UNIVERSITY NAME]", current: "[Current year / semester]" },
+  education: { degree: "B.Sc. Biotechnology", university: "JECRC University", current: "Section A1 · [Current year / semester]" },
   contact: {
     email: "[your.email@example.com]",
     linkedin: "https://www.linkedin.com/in/[your-profile]",
