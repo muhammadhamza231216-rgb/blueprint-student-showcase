@@ -48,7 +48,7 @@ export const profile = {
   ],
   education: { degree: "B.Sc. Biotechnology", university: "JECRC University", section: "A1" },
   contact: {
-    email: "[your.email@example.com]",
+    email: "muhammadhamza231216@gmail.com",
     linkedin: "https://www.linkedin.com/in/[your-profile]",
     github: "https://github.com/[your-username]",
   },
