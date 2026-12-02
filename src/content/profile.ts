@@ -9,8 +9,26 @@ export const profile = {
     careerGoal: "[Describe your career goal.]",
   },
   skills: {
-    technical: ["[Technical skill 1]", "[Technical skill 2]", "[Technical skill 3]"],
-    personal: ["[Personal skill 1]", "[Personal skill 2]", "[Personal skill 3]"],
+    technical: [
+      "Python (Basics)",
+      "MS Excel",
+      "MS Word & PowerPoint",
+      "Basic HTML",
+      "Data Analysis (Basics)",
+      "Lab Techniques (Microscopy, Staining)",
+      "Internet Research",
+      "Canva & Presentations",
+    ],
+    personal: [
+      "Communication",
+      "Teamwork",
+      "Time Management",
+      "Curiosity & Willingness to Learn",
+      "Problem Solving",
+      "Adaptability",
+      "Discipline",
+      "Presentation",
+    ],
   },
   projects: [
     { name: "[Project 1 name]", description: "[Short description of project 1.]", tech: ["[Tech]", "[Tech]"], link: "#" },
