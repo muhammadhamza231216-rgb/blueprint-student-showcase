@@ -1,7 +1,7 @@
 // ✏️ Edit everything about the portfolio here. Replace every [BRACKETED] value with your real details.
 export const profile = {
   name: "Muhammad Hamza",
-  intro: "[A short one or two sentence introduction about yourself.]",
+  intro: "I am a B.Sc. Biotechnology student at JECRC University with a growing interest in Artificial Intelligence. I enjoy exploring how AI can connect with science and am steadily building my skills in this field.",
   interest: "AI Skills",
   about: {
     education: "Pursuing a B.Sc. in Biotechnology at JECRC University (Section A1).",
