@@ -19,4 +19,12 @@ describe("Confirmed contact details", () => {
   it("has no bracketed placeholder left in the LinkedIn link", () => {
     expect(profile.contact.linkedin).not.toMatch(/\[.*\]/);
   });
+
+  it("uses the supplied GitHub profile URL", () => {
+    expect(profile.contact.github).toBe("https://github.com/muhammadhamza231216-rgb");
+  });
+
+  it("has no bracketed placeholder left in the GitHub link", () => {
+    expect(profile.contact.github).not.toMatch(/\[.*\]/);
+  });
 });

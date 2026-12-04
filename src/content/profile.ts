@@ -50,6 +50,6 @@ export const profile = {
   contact: {
     email: "muhammadhamza231216@gmail.com",
     linkedin: "https://www.linkedin.com/in/muhammad-hamza-undefined-798a47453",
-    github: "https://github.com/[your-username]",
+    github: "https://github.com/muhammadhamza231216-rgb",
   },
 };
